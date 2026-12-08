@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("Pengecek Kekontinuan Fungsi Potongan")
+st.title("CekKontinu APP")
 st.write("f(x) = px + q untuk x < a, dan f(x) = rx² + sx + t untuk x ≥ a")
 
 p = st.number_input("p", value=0.0)
@@ -26,7 +26,7 @@ f_a = f(a)
 lim_kiri = f_kiri(a)
 lim_kanan = f_kanan(a)
 
-pilihan = st.selectbox(
+pilihan = st.radio(
     "Pilih fitur",
     [
         "Nilai f(a), limit kiri, limit kanan",
@@ -36,7 +36,6 @@ pilihan = st.selectbox(
         "Semua fitur",
     ],
 )
-
 def tampil_nilai():
     st.subheader("Nilai f(a) dan limit")
     st.write(f"f(a) = {f_a}")
